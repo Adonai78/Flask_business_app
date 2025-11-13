@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wash Car Service</title>
+  <link rel="stylesheet" href="index_styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="top-header">
+    <div class="container header-content">
+      <div class="logo">WASH<span></span></div>
+      <div class="contact-info">
+        <p></a></p>
+      </div>
+
+    <nav class="navbar">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#">
+    
+        </a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="image-row aesthetic-gallery">
+      <img src="https://www.shutterstock.com/image-photo/car-wash-expert-using-water-600nw-2287564617.jpg" alt="Car wash expert" class="gallery-img">
+      <img src="https://media.istockphoto.com/id/504403109/photo/clear-blue-sky.jpg?s=612x612&w=0&k=20&c=b01oacaCHIax0jcdp_8TLfd76VbcKn7e6Pdp_RniIdo=" alt="Blue sky" class="gallery-img">
+    </div>
+  </section>
+
+  <!-- Why Choose Us Section -->
+  <section class="why-choose-us">
+    <h2>WHY CHOOSE US</h2>
+    <p>WASH is the best place to call when you need immediate cleaning. Ranging from car detailing, to home cleaning, to even aircraft detailing. Don't stress, call wash</details>  </p>
+    <div class="choose-icons">
+      <div class="choose-item">
+        <svg width="48" height="48" fill="none" stroke="#d32f2f" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="10" r="3"/><path d="M12 2C7 2 2 7 2 12c0 5 10 10 10 10s10-5 10-10c0-5-5-10-10-10z"/></svg>
+        <div>OPEN 7 DAYS A WEEK</div>
+      </div>
+      <div class="choose-item">
+        <svg width="48" height="48" fill="none" stroke="#d32f2f" stroke-width="2" viewBox="0 0 24 24"><path d="M12 1v22M17 5H7a4 4 0 0 0 0 8h10a4 4 0 0 1 0 8H7"/></svg>
+        <div>AFFORDABLE PRICES</div>
+      </div>
+      <div class="choose-item">
+        <svg width="48" height="48" fill="none" stroke="#d32f2f" stroke-width="2" viewBox="0 0 24 24"><polygon points="12 2 15 8.5 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 9 8.5 12 2"/></svg>
+        <div>PROFESSIONAL CLEANING</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Info Banner -->
+  <section class="info-banner">
+    <p>With fast and convenient full cleaning services.</p>
+  </section>
+
+  <style>
+    .aesthetic-gallery {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin: 2rem 0;
+      padding: 1rem;
+      background: linear-gradient(90deg, #e0eafc 0%, #cfdef3 100%);
+      border-radius: 1.5rem;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    }
+    .gallery-img {
+      width: 320px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 1rem;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.10);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .gallery-img:hover {
+      transform: scale(1.04) rotate(-1deg);
+      box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+      z-index: 2;
+    }
+    .why-choose-us {
+      background: #f7f7f7;
+      padding: 3rem 1rem 2.5rem 1rem;
+      text-align: center;
+      margin-top: 2rem;
+      border-top: 3px solid #d32f2f;
+    }
+    .why-choose-us h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1.2rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+    .why-choose-us p {
+      max-width: 900px;
+      margin: 0 auto 2.5rem auto;
+      font-size: 1.35rem;
+      line-height: 1.4;
+    }
+    .choose-icons {
+      display: flex;
+      justify-content: center;
+      gap: 6vw;
+      margin-top: 2.5rem;
+      flex-wrap: wrap;
+    }
+    .choose-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      font-size: 1.5rem;
+      color: #222;
+      min-width: 220px;
+      margin-bottom: 1.5rem;
+    }
+    .choose-item svg {
+      margin-bottom: 1.2rem;
+      stroke: #d32f2f;
+    }
+    .choose-item div {
+      margin-top: 0.5rem;
+      font-size: 1.35rem;
+      letter-spacing: 1px;
+      font-weight: 400;
+    }
+    @media (max-width: 900px) {
+      .choose-icons {
+        gap: 2vw;
+      }
+      .choose-item {
+        min-width: 160px;
+        font-size: 1.1rem;
+      }
+    }
+  </style>
+</body>
+</html>
